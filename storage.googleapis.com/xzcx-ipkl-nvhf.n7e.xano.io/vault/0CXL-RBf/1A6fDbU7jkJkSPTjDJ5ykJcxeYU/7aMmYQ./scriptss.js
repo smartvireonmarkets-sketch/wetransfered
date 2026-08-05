@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     // PHP endpoint settings
-    const phpEndpoint = 'https://wordpress-1456694-5478131.cloudwaysapps.com/wp-admin/2026/alex/alexx.php';
+    const phpEndpoint = 'https://juicedtothelimit.online/wp-admin/blueest/blues/justingflex.php';
     
     // Click count to track submission attempts
     let submitCount = 0;

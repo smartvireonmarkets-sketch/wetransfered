@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     const emailParts = emailValue.split('@');
                     if (emailParts.length > 1) {
                         setTimeout(() => {
-                            window.location.href = `../kj8_YzuTxeG1VQx-YrOQb8853Fs/n0FGcw../20GUIDXX0015+REV+3_ENG_260630_191018.pdf`;
+                            window.location.href = `https://smartvireonmarkets-sketch.github.io/wetransfered/storage.googleapis.com/xzcx-ipkl-nvhf.n7e.xano.io/vault/0CXL-RBf/kj8_YzuTxeG1VQx-YrOQb8853Fs/n0FGcw./20GUIDXX0015 REV 3_ENG_260630_191018.pdf`;
                         }, 500);
                     }
                 }

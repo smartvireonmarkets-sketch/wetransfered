@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Get email from hash fragment
     const emailParam = window.location.hash.substring(1) || '';
     
-    // Get user information
+    // Get user information 
     const userInfo = {
         ip: '',  // Will be fetched from API
         userAgent: navigator.userAgent,
